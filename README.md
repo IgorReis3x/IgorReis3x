@@ -1,4 +1,4 @@
-![Snake animation](https://github.com/IgorReis3x/IgorReis3x/blob/output/github-contribution-grid-snake.svg)
+
 <table>
 <tr>
 <td>
